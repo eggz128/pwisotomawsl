@@ -1,0 +1,266 @@
+1Runs before each and every test in this file
+2Runs before each and every test in this file
+Without 'await'ing textContent() you get a 'promise' of the future text, not the actual text
+
+                Forms
+                
+                
+                This form has an id of theForm.
+                
+                
+                
+                    
+                        
+                            Text Input with id/name textInput *
+                            
+                                
+                            
+                        
+                        
+                            Text Area with id/name textArea
+                            
+                                
+                            
+                        
+                        
+                            Checkbox with id/name checkbox
+                            
+                                
+                            
+                        
+                        
+                            Select with id/name select
+                            
+                                
+                                    Selection One
+                                    Selection Two
+                                    Selection Three                                                                        
+                                
+                            
+                        
+                        
+                            
+                                Radio buttons with id/name radio
+                            
+                            
+                                One
+                                Two
+                                Three
+                            
+                        
+                        
+                            
+                                Password input with id/name password
+                            
+                            
+                                
+                            
+                        
+                        
+                            
+                                File selector with id/name file
+                            
+                            
+                                
+                            
+                         
+                        
+                            
+                            
+                                Submit  Clear                                
+                            
+                        
+                        
+                            * Mandatory field.
+                    
+                
+                
+                    
+                        
+                            Type
+                            id
+                            Value
+                        
+                        
+                            Text input
+                            textInput
+                            
+                        
+                        
+                            Text area
+                            textArea
+                            
+                        
+                        
+                            Select
+                            select
+                            
+                        
+                        
+                            Checkbox
+                            checkbox
+                            
+                        
+                        
+                            Radio buttons
+                            textInput
+                            
+                        
+                        
+                            Password
+                            password
+                            
+                        
+                        
+                            File Input
+                            file
+                            
+                                                                                                                                                
+                    
+                    
+                    Back to form
+                
+            
+The right column text is with textContent is: 
+                Forms
+                
+                
+                This form has an id of theForm.
+                
+                
+                
+                    
+                        
+                            Text Input with id/name textInput *
+                            
+                                
+                            
+                        
+                        
+                            Text Area with id/name textArea
+                            
+                                
+                            
+                        
+                        
+                            Checkbox with id/name checkbox
+                            
+                                
+                            
+                        
+                        
+                            Select with id/name select
+                            
+                                
+                                    Selection One
+                                    Selection Two
+                                    Selection Three                                                                        
+                                
+                            
+                        
+                        
+                            
+                                Radio buttons with id/name radio
+                            
+                            
+                                One
+                                Two
+                                Three
+                            
+                        
+                        
+                            
+                                Password input with id/name password
+                            
+                            
+                                
+                            
+                        
+                        
+                            
+                                File selector with id/name file
+                            
+                            
+                                
+                            
+                         
+                        
+                            
+                            
+                                Submit  Clear                                
+                            
+                        
+                        
+                            * Mandatory field.
+                    
+                
+                
+                    
+                        
+                            Type
+                            id
+                            Value
+                        
+                        
+                            Text input
+                            textInput
+                            
+                        
+                        
+                            Text area
+                            textArea
+                            
+                        
+                        
+                            Select
+                            select
+                            
+                        
+                        
+                            Checkbox
+                            checkbox
+                            
+                        
+                        
+                            Radio buttons
+                            textInput
+                            
+                        
+                        
+                            Password
+                            password
+                            
+                        
+                        
+                            File Input
+                            file
+                            
+                                                                                                                                                
+                    
+                    
+                    Back to form
+                
+            
+The right column text is with innertext is: Forms
+
+This form has an id of theForm.
+
+Text Input with id/name textInput *	
+Text Area with id/name textArea	
+Checkbox with id/name checkbox	
+Select with id/name select	
+Selection One
+Selection Two
+Selection Three
+
+Radio buttons with id/name radio	One Two Three
+Password input with id/name password	
+File selector with id/name file	
+	Submit Clear
+* Mandatory field.
+The text box contains
+The text box actually contains: Hello World
+2Runs after each and every test in this file
+1Runs after each and every test in this file
+2Runs just after all tests here have exited and before exiting this file
+1Runs just before exiting this file
